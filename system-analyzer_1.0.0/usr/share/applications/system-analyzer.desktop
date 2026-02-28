@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=System Analyzer
+Exec=/usr/local/bin/system-analyzer
+Icon=system-analyzer
+Type=Application
+Categories=Utility;System;
+Terminal=false

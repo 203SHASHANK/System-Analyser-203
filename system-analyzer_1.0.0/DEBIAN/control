@@ -1,0 +1,11 @@
+Package: system-analyzer
+Version: 1.0.0
+Section: utils
+Priority: optional
+Architecture: amd64
+Maintainer: Shashank S <203shashanks@gmail.com>
+Depends: libc6
+Installed-Size: 5868
+Homepage: https://github.com/203SHASHANK/System-Analyser-203
+Description: Native Ubuntu System Analyzer
+ Lightweight desktop system monitoring tool built with Go and Wails.
