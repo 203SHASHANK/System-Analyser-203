@@ -1,0 +1,136 @@
+@import "tailwindcss";
+
+@theme {
+  --color-dark-bg: var(--bg-color, #0b0c10);
+  --color-dark-card: var(--card-color, #1f2833);
+  --color-neon-blue: var(--accent-color, #66fcf1);
+  --color-neon-blue-dark: var(--accent-dark, #45a29e);
+  --color-text-off-white: var(--text-color, #c5c6c7);
+  --color-white: var(--pure-text, #ffffff);
+  --color-black: var(--pure-bg, #000000);
+  --color-danger: #ff4c4c;
+  --color-warning: #fbc02d;
+  --color-success: #4cd137;
+}
+
+@layer base {
+  body {
+    @apply bg-dark-bg text-text-off-white font-sans antialiased overflow-hidden transition-colors duration-500;
+  }
+}
+
+:root {
+  --bg-color: #0b0c10;
+  --card-color: #1f2833;
+  --text-color: #c5c6c7;
+  --accent-color: #66fcf1;
+  --accent-dark: #45a29e;
+  --pure-text: #ffffff;
+  --pure-bg: #000000;
+}
+
+:root.theme-light {
+  --bg-color: #f0f2f5;
+  --card-color: #ffffff;
+  --text-color: #333333;
+  --pure-text: #000000;
+  --pure-bg: #e0e0e0;
+}
+
+/* Animations Toggle */
+:root.theme-no-animations * {
+  animation: none !important;
+  transition: none !important;
+}
+
+/* Compact Mode Toggle */
+:root.theme-compact .p-8 {
+  padding: 1.25rem !important;
+}
+
+:root.theme-compact .p-6 {
+  padding: 1rem !important;
+}
+
+:root.theme-compact .p-4 {
+  padding: 0.5rem !important;
+}
+
+:root.theme-compact .py-8 {
+  padding-top: 1.25rem !important;
+  padding-bottom: 1.25rem !important;
+}
+
+:root.theme-compact .py-3 {
+  padding-top: 0.5rem !important;
+  padding-bottom: 0.5rem !important;
+}
+
+:root.theme-compact .mb-8 {
+  margin-bottom: 1rem !important;
+}
+
+:root.theme-compact .mb-10 {
+  margin-bottom: 1.5rem !important;
+}
+
+:root.theme-compact .gap-8 {
+  gap: 1rem !important;
+}
+
+:root.theme-compact .h-16 {
+  height: 3rem !important;
+  width: 3rem !important;
+}
+
+:root.theme-compact .text-3xl {
+  font-size: 1.5rem !important;
+}
+
+/* Accent Colors */
+:root[data-accent="neon-blue"] {
+  --accent-color: #00f0ff;
+  --accent-dark: #00b3bf;
+}
+
+:root[data-accent="success"] {
+  --accent-color: #4cd137;
+  --accent-dark: #3da32c;
+}
+
+:root[data-accent="warning"] {
+  --accent-color: #fbc02d;
+  --accent-dark: #c89a24;
+}
+
+:root[data-accent="danger"] {
+  --accent-color: #ff4c4c;
+  --accent-dark: #cc3d3d;
+}
+
+.glass-panel {
+  @apply bg-dark-card/80 backdrop-blur-lg border border-white/5 shadow-xl rounded-2xl;
+}
+
+.neon-text {
+  text-shadow: 0 0 10px var(--color-neon-blue);
+}
+
+/* Scrollbar styles */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-neon-blue-dark);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-neon-blue);
+}
